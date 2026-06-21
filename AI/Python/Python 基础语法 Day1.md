@@ -45,13 +45,13 @@ text = ('Put several strings within parentheses '
         'to have them joined together.') => 
 'Put several strings within parentheses to have them joined together.'
 
-// 用作变量
+# 用作变量
 prefix = 'Py'
 prefix 'thon'  # 不能拼接变量和字符串字面值
   File "<stdin>", line 1
     prefix 'thon'
            ^^^^^^
-// 用作表达式           
+# 用作表达式           
 ('un' * 3) 'ium'
   File "<stdin>", line 1
     ('un' * 3) 'ium'
@@ -64,13 +64,13 @@ SyntaxError: invalid syntax
 ```python
 a = 'abcd'
 
-// 索引
+# 索引
 a[0] => 'a'
 a[3] = 'd'
 a[-1] => 'd'
 a[-2] => 'c'
 
-// 切片
+# 切片
 a[1:3] => 'bc'
 a[1:] => 'bcd'
 a[-2:] => 'cd'
@@ -78,10 +78,10 @@ a[:3] => 'abc'
 a[1:3] => 'bc'
 a[1:-2] => 'b'
 
-// 索引不能越界
+# 索引不能越界
 a[4] => IndexError: string index out of range
 
-// 切片会自动处理越界索引
+# 切片会自动处理越界索引
 a[2:100] => 'cd'
 a[5:] => ''
 ```
@@ -98,7 +98,7 @@ a[5:] => ''
 ```python
 a = 'abcd'
 a[0] = 'b'
-// TypeError: 'str' object does not support item assignment
+# TypeError: 'str' object does not support item assignment
 ```
 
 内置函数 [`len()`](https://docs.python.org/zh-cn/3.14/library/functions.html#len "len") 返回字符串的长度。
@@ -140,13 +140,13 @@ list => [1, 2, 3, 4, 5, 6]
 ```python
 list = [1, 2, 3, 4, 5]
 
-// 删除元素
+# 删除元素
 list[1:2] = [] # list => [1, 3, 4, 5]
 
-// 清空列表，通过删除所有元素
+# 清空列表，通过删除所有元素
 list[:] = [] # list => []
 
-// 通过指向新的列表内存地址，达到清空列表的目的
+# 通过指向新的列表内存地址，达到清空列表的目的
 list = []  # list => []
 ```
 
